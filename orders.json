@@ -1,0 +1,12 @@
+[
+  {
+    "timestamp": "2026-12-12 09:09:28",
+    "items": {
+      "cola": 5
+    },
+    "subtotal": 200,
+    "discount": 20.0,
+    "gst": 32.4,
+    "total": 212.4
+  }
+]
