@@ -8,5 +8,36 @@
     "discount": 20.0,
     "gst": 32.4,
     "total": 212.4
+  },
+  {
+    "timestamp": "2026-12-13 08:25:53",
+    "items": {
+      "maaza": 5
+    },
+    "subtotal": 225,
+    "discount": 22.5,
+    "gst": 36.45,
+    "total": 238.95
+  },
+  {
+    "timestamp": "2026-12-13 08:29:51",
+    "items": {
+      "sprite": 5,
+      "maaza": 2
+    },
+    "subtotal": 265,
+    "discount": 26.5,
+    "gst": 42.93,
+    "total": 281.43
+  },
+  {
+    "timestamp": "2026-12-13 08:49:35",
+    "items": {
+      "maaza": 6
+    },
+    "subtotal": 270,
+    "discount": 27.0,
+    "gst": 43.74,
+    "total": 286.74
   }
 ]
