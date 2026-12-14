@@ -1,0 +1,16 @@
+[
+  {
+    "city": "Delhi",
+    "country": "India",
+    "temperature_c": 18.3,
+    "wind_kmh": 10.2,
+    "checked_at": "2026-12-14 07:41:31"
+  },
+  {
+    "city": "Siw\u0101ni",
+    "country": "India",
+    "temperature_c": 19.8,
+    "wind_kmh": 8.9,
+    "checked_at": "2026-12-14 07:41:47"
+  }
+]
